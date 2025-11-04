@@ -4,11 +4,14 @@ Gebaseerd op de officiële Franse toegankelijkheidsrichtlijnen.
 
 * 🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/ (Frankrijk)
 * 🔗 https://accessibilite.public.lu/en/raweb1/criteres.html (Luxemberg)
+* 🔗 https://nldesignsystem.nl/wcag/ (NL Design System guidelines)
 
 ## 1.Afbeeldingen
 
-### Criterium 1.1 [A]
+### Criterium 1.1 [A] - = WCAG 1.1.1(A)
 Heeft elke afbeelding een tekstalternatief?
+* 🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.1
+* 🔗 https://www.w3.org/TR/WCAG21/#non-text-content
 
 ### Criterium 1.2 [A]
 Wordt elke decoratieve afbeelding correct genegeerd door hulptechnologieën?
