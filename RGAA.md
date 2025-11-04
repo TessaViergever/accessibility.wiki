@@ -2,7 +2,8 @@
 
 Gebaseerd op de officiële Franse toegankelijkheidsrichtlijnen.
 
-🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/
+🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/ (Frankrijk)
+🔗 https://accessibilite.public.lu/en/raweb1/criteres.html (Luxemberg)
 
 ## 1.Afbeeldingen
 
