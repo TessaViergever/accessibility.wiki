@@ -165,7 +165,7 @@
 ##### 4.13.1
 ##### 4.13.2
 
-## 2. Operable (bedienbaar)
+## 2. Operable (W3) = Bedienbaar (NLDS)
 
 ### 5. RGAA Tables
 
@@ -182,15 +182,100 @@
 #### 5.4 For each [data table with a title](https://accessibilite.public.lu/en/raweb1/glossaire.html#data-table-with-a-title), is the title correctly associated with the data table?
 ##### 5.4.1 
 
-#### 5.5
-#### 5.6
-#### 5.7
-#### 5.8
+#### 5.5 For each [data table with a title](https://accessibilite.public.lu/en/raweb1/glossaire.html#data-table-with-a-title), is the title relevant?
+##### 5.5.1 
 
+#### 5.6 For each [data table](https://accessibilite.public.lu/en/raweb1/glossaire.html#data-table), are each [column header](https://accessibilite.public.lu/en/raweb1/glossaire.html#column-or-row-header) and each [row header](https://accessibilite.public.lu/en/raweb1/glossaire.html#column-or-row-header) correctly declared?
+##### 5.6.1 
+##### 5.6.2
+##### 5.6.3 
+##### 5.6.4 
 
+#### 5.7 For each [data table](https://accessibilite.public.lu/en/raweb1/glossaire.html#data-table), is the appropriate technique used to associate each cell with its [headers](https://accessibilite.public.lu/en/raweb1/glossaire.html#column-or-row-header) (excluding special cases)?
+##### 5.7.1 
+##### 5.7.2
+##### 5.7.3 
+##### 5.7.4 
+##### 5.7.5 
 
+#### 5.8 Each [layout table](https://accessibilite.public.lu/en/raweb1/glossaire.html#layout-table) must not use elements specific to [data tables](https://accessibilite.public.lu/en/raweb1/glossaire.html#data-table). Is this rule respected?
+##### 5.8.1 
 
+### 6. RGAA Links
 
+#### 6.1 Is every [link](https://accessibilite.public.lu/en/raweb1/glossaire.html#link) explicit (except in special cases)?
+##### 6.1.1
+##### 6.1.2
+##### 6.1.3
+##### 6.1.4
+##### 6.1.5
+
+#### 6.2 On each web page, does each [link](https://accessibilite.public.lu/en/raweb1/glossaire.html#link) have an [accessible name](https://accessibilite.public.lu/en/raweb1/glossaire.html#accessible-name-of-a-link)?
+##### 6.6.1
+
+### 7. RGAA Scripts
+
+#### 7.1 Is each [script](https://accessibilite.public.lu/en/raweb1/glossaire.html#script), if necessary, [compatible with assistive technologies](https://accessibilite.public.lu/en/raweb1/glossaire.html#compatible-with-assistive-technologies)? [Criterion 7.1](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-7-1)
+##### 7.1.1 
+##### 7.1.2
+##### 7.1.3 
+
+#### 7.2 For each [script](https://accessibilite.public.lu/en/raweb1/glossaire.html#script) with an [alternative](https://accessibilite.public.lu/en/raweb1/glossaire.html#alternative-to-a-script), is this alternative relevant?
+##### 7.2.1 
+##### 7.2.2
+##### 7.2.3 
+
+#### 7.3 Is each [script](https://accessibilite.public.lu/en/raweb1/glossaire.html#script) [accessible and operable by keyboard and any pointing device](https://accessibilite.public.lu/en/raweb1/glossaire.html#accessible-and-operable-by-keyboard-and-any-pointing-device) (excluding special cases)?
+##### 7.3.1 
+##### 7.3.2 
+
+#### 7.4 For each [script](https://accessibilite.public.lu/en/raweb1/glossaire.html#script) that initiates a [change of context](https://accessibilite.public.lu/en/raweb1/glossaire.html#changes-of-context), is the user warned or does the user have control?
+##### 7.4.1 
+
+#### 7.5 On each web page, are [status messages](https://accessibilite.public.lu/en/raweb1/glossaire.html#status-message) correctly rendered (by assistive technologies)?
+##### 7.5.1 
+##### 7.5.2 
+##### 7.5.3 
+
+### 8. Mandatory elements
+
+#### 8.1 Has each web page a defined [document type](https://accessibilite.public.lu/en/raweb1/glossaire.html#document-type)? [Criterion 8.1](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-8-1)
+##### 8.1.1
+
+#### 8.2 For each web page, is the generated source code valid for the specified [document type](https://accessibilite.public.lu/en/raweb1/glossaire.html#document-type)? [Criterion 8.2](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-8-2)
+##### 8.2.1
+
+#### 8.3 On each web page, is the [default language](https://accessibilite.public.lu/en/raweb1/glossaire.html#default-language) present?
+##### 8.3.1
+
+#### 8.4 For each web page with a [default language](https://accessibilite.public.lu/en/raweb1/glossaire.html#default-language), is the [language code](https://accessibilite.public.lu/en/raweb1/glossaire.html#language-code) relevant?
+##### 8.4.1
+
+#### 8.5 Does every web page have a [page title](https://accessibilite.public.lu/en/raweb1/glossaire.html#page-title)?
+##### 8.5.1
+
+#### 8.6 For each web page with a [page title](https://accessibilite.public.lu/en/raweb1/glossaire.html#page-title), is this title relevant?
+##### 8.6.1
+
+#### 8.7 On each web page, is each [language change](https://accessibilite.public.lu/en/raweb1/glossaire.html#language-change) indicated in the source code (excluding special cases)?
+##### 8.7.1
+
+#### 8.8 On each web page, is the language code for each [language change](https://accessibilite.public.lu/en/raweb1/glossaire.html#language-change) valid and relevant?
+##### 8.8.1
+
+#### 8.9 On each web page, tags must not be used [only for layout purposes](https://accessibilite.public.lu/en/raweb1/glossaire.html#only-for-layout-purposes). Is this rule respected?
+##### 8.9.1
+
+#### 8.10 On each web page, are changes in [reading direction](https://accessibilite.public.lu/en/raweb1/glossaire.html#reading-direction) indicated?
+##### 8.10.1
+##### 8.10.2
+
+### 9. RGAA Information structure
+
+#### 9.1
+#### 9.2
+#### 9.3
+#### 9.4
 
 
 ## 3. Understandable (begrijpelijk)
