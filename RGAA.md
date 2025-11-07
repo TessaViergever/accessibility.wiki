@@ -8,7 +8,7 @@ Gebaseerd op de officiële Franse toegankelijkheidsrichtlijnen.
 
 ## 1.Afbeeldingen
 
-### Criterium 1.1 [A] - = WCAG 1.1.1(A)
+### Criterium 1.1 [A]
 Heeft elke afbeelding een tekstalternatief?
 * 🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.1
 * 🔗 https://www.w3.org/TR/WCAG21/#non-text-content
