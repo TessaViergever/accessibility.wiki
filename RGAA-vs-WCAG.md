@@ -278,7 +278,67 @@
 #### 9.4
 
 
-## 3. Understandable (begrijpelijk)
+## 3. Understandable (W3) = Begrijpelijk (NLDS)
+
+### 10. RGAA Presentation of information
+
+#### 10.1 In the website, are [style sheets](https://accessibilite.public.lu/en/raweb1/glossaire.html#style-sheet) used to control the [presentation of information](https://accessibilite.public.lu/en/raweb1/glossaire.html#presentation-of-information)?
+##### 10.1.1
+##### 10.1.2
+##### 10.1.3
+
+#### 10.2 On each web page, is the [visible content](https://accessibilite.public.lu/en/raweb1/glossaire.html#visible-content) conveying information still present when the [style sheets](https://accessibilite.public.lu/en/raweb1/glossaire.html#style-sheet) are deactivated?
+##### 10.2.1
+
+#### 10.3 On each web page, does the information remain [understandable](https://accessibilite.public.lu/en/raweb1/glossaire.html#understandable-reading-order) when the [style sheets](https://accessibilite.public.lu/en/raweb1/glossaire.html#style-sheet) are deactivated?
+##### 10.3.1
+
+#### 10.4 On each web page, is the text still readable when the [font size](https://accessibilite.public.lu/en/raweb1/glossaire.html#font-size) is increased by at least 200% (excluding special cases)?
+##### 10.4.1
+##### 10.4.2
+
+#### 10.5 On each web page, are the CSS declarations for element background and font colours used correctly? [Criterion 10.5](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-10-5)
+##### 10.5.1
+##### 10.5.2
+##### 10.5.3
+
+#### 10.6 On each web page, is each [link whose nature is not obvious](https://accessibilite.public.lu/en/raweb1/glossaire.html#link-whose-nature-is-not-obvious) visible in relation to the surrounding text?
+##### 10.6.1
+
+#### 10.7 On each web page, for each element receiving the focus, is the [focus](https://accessibilite.public.lu/en/raweb1/glossaire.html#when-focused) visible?
+##### 10.7.1
+
+#### 10.8 For each web page, should [hidden content](https://accessibilite.public.lu/en/raweb1/glossaire.html#hidden-content) be ignored by assistive technologies?
+##### 10.8.1
+
+#### 10.9 On each web page, information must not be conveyed solely [by shape, size or location](https://accessibilite.public.lu/en/raweb1/glossaire.html#indication-conveyed-by-shape-size-or-location). Is this rule respected?
+##### 10.9.1
+##### 10.9.2
+##### 10.9.3
+##### 10.9.4
+
+#### 10.10 On each web page, information must not be conveyed [by shape, size or location](https://accessibilite.public.lu/en/raweb1/glossaire.html#indication-conveyed-by-shape-size-or-location) only. Is this rule implemented appropriately?
+##### 10.10.1
+##### 10.10.2
+##### 10.10.3
+##### 10.10.4
+
+#### 10.11 For each web page, can the content be presented without any loss of information or functionality and without having to scroll vertically for a window with a height of 256 px or horizontally for a window with a width of 320 px (excluding special cases)?
+##### 10.11.1
+##### 10.11.2
+
+#### 10.12 On each web page, can the text spacing properties be redefined by the user without loss of content or functionality (except in special cases)? 
+##### 10.12.1
+
+#### 10.13 On each web page, is the additional content appearing when focused or when hovering over a [user interface component](https://accessibilite.public.lu/en/raweb1/glossaire.html#user-interface-component) controllable by the user (excluding special cases)?
+##### 10.13.1
+##### 10.13.2
+##### 10.13.3
+
+#### 10.14 On each web page, can additional content that appears using CSS styles only be made visible using the keyboard and any pointing device?
+##### 10.14.1
+##### 10.14.2
+
 ## 4. Robust (robuust)
 
 
@@ -293,3 +353,7 @@
 Heeft elke afbeelding een tekstalternatief?
 * 🔗 https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#1.1
 * 🔗 https://www.w3.org/TR/WCAG21/#non-text-content
+
+- [ ] Done
+- [ ] Needs pro 👀 
+- [ ] NVT
