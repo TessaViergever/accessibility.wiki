@@ -12,17 +12,17 @@
 <br/>
 🗣️ _**Definition**: Audio description is a narrated description of visual elements, actions, and scene changes that are important to understanding the content but not conveyed through dialogue or other audio._
 
-- [x]  Does each pre-recorded time-based media have, if necessary, a text transcription or audio description (except in special cases)? | [RGAA Test 4.1](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.1)<br/>
+- [ ]  Does each pre-recorded time-based media have, if necessary, a text transcription or audio description (except in special cases)? | [RGAA Test 4.1](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.1)<br/>
   _📝 Audio-only content = report errors under [WCAG SC 1.2.1](https://nldesignsystem.nl/wcag/1.2.1/)_ <br/>
   _📝 Video content = report errors under [WCAG SC 1.2.3](https://nldesignsystem.nl/wcag/1.2.3/)_ 
 
-- [x] For each pre-recorded time-based media with a text transcription or synchronized audio description, are these relevant (except in special cases)? | [RGAA Test 4.2](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.2)<br/>
+- [ ] For each pre-recorded time-based media with a text transcription or synchronized audio description, are these relevant (except in special cases)? | [RGAA Test 4.2](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.2)<br/>
 _📝 Audio-only content = report errors under [WCAG SC 1.2.1](https://nldesignsystem.nl/wcag/1.2.1/)_ <br/>
 _📝 Video content = report errors under [WCAG SC 1.2.3](https://nldesignsystem.nl/wcag/1.2.3/)_
 
 **Synchronized Captions:**
 
-- [x] Does each pre-recorded synchronized time-based media have, if necessary, synchronized captions/subtitles (except in special cases)? | [RGAA Test 4.3](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.3) <br/>
+- [ ] Does each pre-recorded synchronized time-based media have, if necessary, synchronized captions/subtitles (except in special cases)? | [RGAA Test 4.3](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.3) <br/>
 _📝 Report errors under [WCAG SC 1.2.2](https://nldesignsystem.nl/wcag/1.2.2/)_
 
 🗣️ _**Definition**: Synchronized captions/subtitles is text overlay that displays spoken dialogue, sound effects, and other audio information at the same time as the corresponding audio occurs_ <br/>
@@ -38,7 +38,7 @@ _📝 Report errors under [WCAG SC 1.2.2](https://nldesignsystem.nl/wcag/1.2.2/)
 
 **Caption Quality Assessment:**
 
-- [x] For each pre-recorded synchronized time-based media with synchronized captions, does at least one caption track meet these conditions? | [RGAA Test 4.4](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.4)
+- [ ] For each pre-recorded synchronized time-based media with synchronized captions, does at least one caption track meet these conditions? | [RGAA Test 4.4](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.4)
   - The captions are in the language of the video
   - The captions are relevant (accurately represent the audio content)
   - The captions are correctly synchronized (appear at the right time with the corresponding audio)
@@ -65,12 +65,12 @@ The following content is exempt from transcript, caption, and audio description 
 
 **Audio Description Quality Assessment:**
 
-- [x] For each pre-recorded time-based media with a synchronized audio description, is this audio description relevant? | [RGAA Test 4.6](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.6)
+- [ ] For each pre-recorded time-based media with a synchronized audio description, is this audio description relevant? | [RGAA Test 4.6](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.6)
 _📝 Report errors under [WCAG SC 1.2.5](https://nldesignsystem.nl/wcag/1.2.5/)_
 
 **Media Player Accessibility:**
 
-- [x] For time-based media players, ensure compatibility with assistive technologies
+- [ ] For time-based media players, ensure compatibility with assistive technologies
 
   - **Note:** Media player compatibility is covered by general WCAG requirements but does not have a specific RGAA test methodology
 
@@ -85,13 +85,13 @@ _📝 Report errors under [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)
 
 **Media Player Keyboard Accessibility:**
 
-- [x] Does each time-based media have a media player that is keyboard accessible and controllable? | [RGAA Test 4.11](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.11)
+- [ ] Does each time-based media have a media player that is keyboard accessible and controllable? | [RGAA Test 4.11](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.11)
   - [x] Ensure all player controls (play/pause, volume, seek, captions toggle, fullscreen) can be operated with keyboard only
  _📝 Report errors under [WCAG SC 2.1.1](https://nldesignsystem.nl/wcag/2.1.1/)_
 
 **Media Control Labeling:**
 
-- [x] For each time-based media player, are the necessary media controls accessible and correctly labeled?
+- [ ] For each time-based media player, are the necessary media controls accessible and correctly labeled?
 
   - This contributes to [RGAA Test 4.11](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.11) (for operability) and general WCAG requirements (for labeling)
 📝  Report errors under [WCAG SC 4.1.2](https://nldesignsystem.nl/wcag/4.1.2/) and/or [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)
@@ -100,12 +100,12 @@ _📝 Report errors under [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)
 
 **Media Player Control Accessibility:**
 
-- [x] Is the viewing of each time-based media, if required, accessible and operable by keyboard and any pointing device? | [RGAA Test 4.11](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.11)
+- [ ] Is the viewing of each time-based media, if required, accessible and operable by keyboard and any pointing device? | [RGAA Test 4.11](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.11)
 _📝 Report errors under [WCAG SC 2.1.1](https://nldesignsystem.nl/wcag/2.1.1/), [WCAG SC 2.1.2](https://nldesignsystem.nl/wcag/2.1.2/) and/or [WCAG SC 2.5.1](https://nldesignsystem.nl/wcag/2.5.1/)_
 
 **Non-time-based Media Control Accessibility:**
 
-- [x] Is the viewing of each non-time-based media accessible and operable by keyboard and any pointing device? |  [RGAA Test 4.12](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.12)
+- [ ] Is the viewing of each non-time-based media accessible and operable by keyboard and any pointing device? |  [RGAA Test 4.12](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.12)
 _📝 Report errors under [WCAG SC 2.1.1](https://nldesignsystem.nl/wcag/2.1.1/) and/or [WCAG SC 2.1.2](https://nldesignsystem.nl/wcag/2.1.2/)_
 
 **Media Assistive Technology Compatibility:**
@@ -118,7 +118,7 @@ _⚠️ This criterion does not apply when time-based media or non-time-based me
 
 **Media Content Information (Non-RGAA):**
 
-- [x] For each synchronized time-based media, is textual information about the media content available (title, audio description, subtitles, etc.)?
+- [ ] For each synchronized time-based media, is textual information about the media content available (title, audio description, subtitles, etc.)?
 
   - **Note:** Media content information requirements are covered by general WCAG requirements but do not have a specific RGAA test methodology
 _📝 Report errors under [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)_
@@ -133,9 +133,9 @@ _📝 Report errors under [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)
 
 **Media Processing and Conversion:**
 
-- [x] For each feature that transmits, converts or records pre-recorded synchronised time-based media that has a captions track, do the captions meet at the end of the process these conditions? | [RAWeb Test 4.15](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-4-15)
+- [ ] For each feature that transmits, converts or records pre-recorded synchronised time-based media that has a captions track, do the captions meet at the end of the process these conditions? | [RAWeb Test 4.15](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-4-15)
 
-- [x] For each feature that transmits, converts or records pre-recorded time-based media with audio description, at the end of the process does the audio description meet these conditions? | [RAWeb Test 4.16](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-4-16)
+- [ ] For each feature that transmits, converts or records pre-recorded time-based media with audio description, at the end of the process does the audio description meet these conditions? | [RAWeb Test 4.16](https://accessibilite.public.lu/en/raweb1/criteres.html#crit-4-16)
 
 **Caption Presentation and Customization:**
 
@@ -161,7 +161,7 @@ _⚠️ This criterion does not apply to subtitles embedded in the video (open c
 
 **Color-only Information in Media:**
 
-- [x] Check that information is not conveyed by color alone in video content | [RGAA Test 3.1.5](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.1.5)
+- [ ] Check that information is not conveyed by color alone in video content | [RGAA Test 3.1.5](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#3.1.5)
 _📝 Report errors under [WCAG SC 1.4.1](https://nldesignsystem.nl/wcag/1.4.1/)_
 
 #### 5.3.8 Charts, Maps, and Complex Visual Content
