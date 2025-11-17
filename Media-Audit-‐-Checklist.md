@@ -4,13 +4,13 @@
 
 ### 5.3.1 Pre-recorded Time-based Media Testing
 
-🗣️ _**Definition**: Time-based media refers to audio or video content that plays over time, including audio recordings, video files, multimedia presentations, and synchronized audio-video content. This includes both streamed and downloadable media files._
+🗣️ _**Time-based media** refers to audio or video content that plays over time, including audio recordings, video files, multimedia presentations, and synchronized audio-video content. This includes both streamed and downloadable media files._
 
 **Transcripts and Audio Descriptions:**
 
-🗣️ _**Definition**: Text transcription is a complete text version of all spoken content, sound effects, and relevant audio information._
+🗣️ _**Text transcription** is a complete text version of all spoken content, sound effects, and relevant audio information._
 <br/>
-🗣️ _**Definition**: Audio description is a narrated description of visual elements, actions, and scene changes that are important to understanding the content but not conveyed through dialogue or other audio._
+🗣️ _**Audio description** is a narrated description of visual elements, actions, and scene changes that are important to understanding the content but not conveyed through dialogue or other audio._
 
 - [ ]  Does each pre-recorded time-based media have, if necessary, a text transcription or audio description (except in special cases)? | [RGAA Test 4.1](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.1)<br/>
   _📝 Audio-only content = report errors under [WCAG SC 1.2.1](https://nldesignsystem.nl/wcag/1.2.1/)_ <br/>
@@ -25,13 +25,13 @@ _📝 Video content = report errors under [WCAG SC 1.2.3](https://nldesignsystem
 - [ ] Does each pre-recorded synchronized time-based media have, if necessary, synchronized captions/subtitles (except in special cases)? | [RGAA Test 4.3](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/#4.3) <br/>
 _📝 Report errors under [WCAG SC 1.2.2](https://nldesignsystem.nl/wcag/1.2.2/)_
 
-🗣️ _**Definition**: Synchronized captions/subtitles is text overlay that displays spoken dialogue, sound effects, and other audio information at the same time as the corresponding audio occurs_ <br/>
-🗣️ _**Definition**: Synchronized time-based media is video content that includes both visual and audio components that play together_
+🗣️ _**Synchronized captions/subtitles** is text overlay that displays spoken dialogue, sound effects, and other audio information at the same time as the corresponding audio occurs_ <br/>
+🗣️ _**Synchronized time-based media** is video content that includes both visual and audio components that play together_
 
   ⚠️ Important terminology note: While this guide uses both terms, there are distinctions:<br/>
- 🗣️ _**Definition**: Captions are designed for deaf and hard-of-hearing viewers; include all audio information (dialogue, sound effects, music, speaker identification); assume viewers cannot hear audio at all_<br/>
+ 🗣️ _**Captions** are designed for deaf and hard-of-hearing viewers; include all audio information (dialogue, sound effects, music, speaker identification); assume viewers cannot hear audio at all_<br/>
     _- Example: "[Phone ringing]", "[Suspenseful music]", "JOHN: Where are you going?"_ <br/>
-🗣️ _**Definition**: Subtitles are primarily for viewers who can hear but need text support (language translation, noisy environments); typically focus on spoken dialogue only_ <br/>
+🗣️ _**Subtitles** are primarily for viewers who can hear but need text support (language translation, noisy environments); typically focus on spoken dialogue only_ <br/>
     _- Example: "Where are you going?" (without sound effect descriptions)_
 
   **For accessibility compliance:** Both RGAA (uses "subtitles") and WCAG (uses "captions") require the same complete audio information that includes sound effects and speaker identification, regardless of terminology used.
@@ -61,7 +61,7 @@ The following content is exempt from transcript, caption, and audio description 
 
 #### 5.3.3 Media Player Controls and Interface
 
-**Definition:** Media player controls refer to the interactive elements that allow users to operate audio or video content, including play/pause buttons, volume controls, seek bars, caption toggles, and fullscreen options.
+🗣️ _**Media player controls** refer to the interactive elements that allow users to operate audio or video content, including play/pause buttons, volume controls, seek bars, caption toggles, and fullscreen options._
 
 **Audio Description Quality Assessment:**
 
@@ -118,9 +118,9 @@ _⚠️ This criterion does not apply when time-based media or non-time-based me
 
 **Media Content Information (Non-RGAA):**
 
-- [ ] For each synchronized time-based media, is textual information about the media content available (title, audio description, subtitles, etc.)?
+⚠️ Media content information requirements are covered by general WCAG requirements but do not have a specific RGAA test methodology
 
-  - **Note:** Media content information requirements are covered by general WCAG requirements but do not have a specific RGAA test methodology
+- [ ] For each synchronized time-based media, is textual information about the media content available (title, audio description, subtitles, etc.)?
 _📝 Report errors under [WCAG SC 1.1.1](https://nldesignsystem.nl/wcag/1.1.1/)_
 
 #### 5.3.6 RAWeb Extended Requirements (Luxembourg-specific)
